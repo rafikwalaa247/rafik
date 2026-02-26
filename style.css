@@ -1,0 +1,29 @@
+body{
+    background-color: gold;
+    display: grid;
+    justify-content:center;
+    align-items: center;
+    height: 100vh;
+}
+form{
+    background-color: yellow;
+    padding: 10px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+form input{
+    background-color: yellowgreen;
+    border:none;
+    padding: 10px 5px;
+    width: 300px;
+    flex-grow: 1;
+}
+form button{
+    background-color: gray;
+    border: none;
+    padding: 10px 5px;
+    width: 30px;
+    flex-grow: 1;
+}
